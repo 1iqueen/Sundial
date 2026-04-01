@@ -1,0 +1,15 @@
+# Build output
+*.exe
+*.o
+*.obj
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Screenshot placeholder
+screenshot.png
